@@ -1,6 +1,8 @@
 ## Photovoltaics Ontology · Independent study guide
 
-[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#pv-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/pv/) · [Publisher resource](https://github.com/ucf-photovoltaics/pv-ontology)
+[Explore Photovoltaics Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#pv-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#pv-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/pv/) · [Publisher resource](https://github.com/ucf-photovoltaics/pv-ontology)
+
+2025-09-18 file · UCF Photovoltaics. Complete project fragment with prefix declarations from MDS-Onto. [Publisher source](https://raw.githubusercontent.com/ucf-photovoltaics/pv-ontology/main/pv-ontology.txt)
 
 PV manufacturing, solar energy research and analysis. Its maintainers describe the project as a subdomain of MDS-Onto.
 
