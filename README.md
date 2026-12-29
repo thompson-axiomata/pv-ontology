@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [ucf-photovoltaics/pv-ontology](https://github.com/ucf-photovoltaics/pv-ontology) at [`7e750eaaa2`](https://github.com/ucf-photovoltaics/pv-ontology/commit/7e750eaaa20a094f0f7abcc987d28915b7bbbd32). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [ucf-photovoltaics/pv-ontology](https://github.com/ucf-photovoltaics/pv-ontology) at [`7e750eaaa2`](https://github.com/ucf-photovoltaics/pv-ontology/commit/7e750eaaa20a094f0f7abcc987d28915b7bbbd32). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
